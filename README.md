@@ -6,6 +6,8 @@ homestream 是一个跨端媒体中心与播放器，支持 **Android / Android 
 
 **English**: homestream is a cross-platform media center and player for Android, Android TV and Windows. It supports video-on-demand, live streaming, multi-screen viewing, music, reading and local-network sync.
 
+项目介绍页：[https://yezhihua419-beep.github.io/homestream/](https://yezhihua419-beep.github.io/homestream/)
+
 ## 下载安装
 
 最新安装包统一发布在 **[Releases](https://github.com/yezhihua419-beep/homestream/releases/latest)** 页面。
