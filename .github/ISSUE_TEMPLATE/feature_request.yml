@@ -1,0 +1,52 @@
+name: 功能建议
+description: 提出希望新增或改进的功能
+title: "[功能建议] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 感谢建议！请勿在公开 Issue 中包含 Cookie、账号、Token、完整播放链接或私人路径等敏感信息。敏感内容可发邮件至 `Yezhihua_yzh@163.com`。
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 涉及平台
+      options:
+        - Android/TV
+        - Windows
+        - 全部平台
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 当前应用版本
+      placeholder: 例如 624417 或 Windows 0.3.30
+    validations:
+      required: true
+  - type: textarea
+    id: feature
+    attributes:
+      label: 想增加或改进什么
+      placeholder: 请描述希望看到的功能或体验变化
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景与痛点
+      description: 现在是怎么做的？哪里不方便？
+    validations:
+      required: false
+  - type: input
+    id: contact
+    attributes:
+      label: 联系方式（可选）
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已确认内容不含 Cookie、账号、Token、完整播放链接、个人隐私或私人路径
+          required: true
