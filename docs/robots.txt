@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yezhihua419-beep.github.io/homestream/sitemap.xml
