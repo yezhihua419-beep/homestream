@@ -1,0 +1,23 @@
+# homestream
+
+> 跨端媒体中心与播放器，支持 Android、Android TV 与 Windows。
+
+homestream 提供点播、直播、球赛多屏同看、电台/音乐、TXT/EPUB 阅读与局域网跨端同步。主要内容与观看进度保存在本机，不需要注册账号。
+
+## 平台
+
+- Android 7.0+（手机、平板与 Android TV 共用同一个 APK）
+- Windows 10 / 11 x64（安装版与便携版）
+- 不提供 macOS / Linux / iOS 版本
+
+## 链接
+
+- 项目介绍页：https://yezhihua419-beep.github.io/homestream/
+- GitHub 仓库：https://github.com/yezhihua419-beep/homestream
+- 最新版本下载：https://github.com/yezhihua419-beep/homestream/releases/latest
+- 问题反馈：https://github.com/yezhihua419-beep/homestream/issues/new/choose
+- 备用邮箱：Yezhihua_yzh@163.com
+
+## 说明
+
+当前公开仓库用于发布安装包、使用说明与接收问题反馈，不提供源代码。本项目仅用于个人学习与自用，不提供、不托管任何音视频或文本内容。
