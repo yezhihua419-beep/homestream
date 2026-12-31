@@ -1,8 +1,10 @@
-# homestream
+# homestream — 跨端媒体中心（Android / Android TV / Windows）
 
-跨端媒体中心，支持 **Android / Android TV** 与 **Windows**。
+homestream 是一个跨端媒体中心与播放器，支持 **Android / Android TV** 与 **Windows**，提供点播、直播、球赛多屏同看、音乐、阅读与局域网同步。
 
 2027，新年快乐 ~ Happy New Year ~
+
+**English**: homestream is a cross-platform media center and player for Android, Android TV and Windows. It supports video-on-demand, live streaming, multi-screen viewing, music, reading and local-network sync.
 
 ## 下载安装
 
@@ -28,6 +30,14 @@
 - 「读」：本地 TXT / EPUB 阅读、网络书源与听书
 - 片库、收藏、观看进度与局域网跨端同步
 - 应用内「我的 → 关于与更新 → 问题与建议」可直接生成带脱敏诊断信息的反馈
+
+## 常见问题
+
+- **homestream 是什么？** 一个跨端媒体中心与播放器，支持 Android、Android TV 和 Windows。
+- **支持 Android TV / 电视吗？** 支持，手机、平板、电视共用同一个 APK，电视端可用遥控器操作。
+- **支持 Windows 吗？** 支持 Windows 10 / 11 x64，提供安装版和便携版。
+- **从哪里下载 homestream APK 或 Windows 安装包？** 在 [Releases](https://github.com/yezhihua419-beep/homestream/releases/latest) 页面下载最新版本。
+- **提供源代码吗？** 当前仓库用于发布安装包、使用说明与接收问题反馈，不提供源代码。
 
 ## 使用条件与声明
 
