@@ -1,10 +1,10 @@
-# homestream — 跨端媒体中心（Android / Android TV / Windows）
+# homestream — 跨端媒体中心（Android Phone/Pad/TV / Windows）
 
-homestream 是一个跨端媒体中心与播放器，支持 **Android / Android TV** 与 **Windows**，提供点播、直播、球赛多屏同看、音乐、阅读与局域网同步。
+homestream 是一个跨端媒体中心与播放器，支持 **Android Phone/Pad/TV** 与 **Windows**，提供点播、直播、球赛多屏同看、音乐、阅读与局域网同步。
 
 2027，新年快乐 ~ Happy New Year ~
 
-**English**: homestream is a cross-platform media center and player for Android, Android TV and Windows. It supports video-on-demand, live streaming, multi-screen viewing, music, reading and local-network sync.
+**English**: homestream is a cross-platform media center and player for Android Phone/Pad/TV and Windows. It supports video-on-demand, live streaming, multi-screen viewing, music, reading and local-network sync.
 
 项目介绍页：[https://yezhihua419-beep.github.io/homestream/](https://yezhihua419-beep.github.io/homestream/)
 
@@ -16,7 +16,7 @@ homestream 是一个跨端媒体中心与播放器，支持 **Android / Android 
 
 | 平台 | 下载哪个文件 | 系统要求 | 安装与使用条件 |
 |---|---|---|---|
-| **Android / Android TV** | `homestream-mobile-*.apk`（手机、平板、电视共用同一个 APK） | Android 7.0+（API 24） | 需要允许「安装未知来源应用」；电视端用遥控器操作即可；首次安装建议用手机或电脑把 APK 传到设备。应用内可检查更新，也可回到 Releases 手动下载覆盖安装（请保留同一签名，覆盖安装不丢数据） |
+| **Android Phone/Pad/TV** | `homestream-mobile-*.apk`（手机、平板、电视共用同一个 APK） | Android 7.0+（API 24） | 需要允许「安装未知来源应用」；电视端用遥控器操作即可；首次安装建议用手机或电脑把 APK 传到设备。应用内可检查更新，也可回到 Releases 手动下载覆盖安装（请保留同一签名，覆盖安装不丢数据） |
 | **Windows** | `homestream-desktop-setup-*-x64.exe`（安装版）或 `homestream-desktop-portable-*-x64.exe`（便携版） | Windows 10 / 11 x64 | 双击安装包按提示安装，或直接运行便携版；若系统 SmartScreen 提示未识别应用，可选择「更多信息 → 仍要运行」；应用内可检查更新，也可回到 Releases 手动下载覆盖安装 |
 
 其他说明：
@@ -35,8 +35,8 @@ homestream 是一个跨端媒体中心与播放器，支持 **Android / Android 
 
 ## 常见问题
 
-- **homestream 是什么？** 一个跨端媒体中心与播放器，支持 Android、Android TV 和 Windows。
-- **支持 Android TV / 电视吗？** 支持，手机、平板、电视共用同一个 APK，电视端可用遥控器操作。
+- **homestream 是什么？** 一个跨端媒体中心与播放器，支持 Android Phone/Pad/TV 和 Windows。
+- **支持 Android 手机、平板和电视吗？** 支持，手机、平板、电视共用同一个 APK，电视端可用遥控器操作。
 - **支持 Windows 吗？** 支持 Windows 10 / 11 x64，提供安装版和便携版。
 - **从哪里下载 homestream APK 或 Windows 安装包？** 在 [Releases](https://github.com/yezhihua419-beep/homestream/releases/latest) 页面下载最新版本。
 - **提供源代码吗？** 当前仓库用于发布安装包、使用说明与接收问题反馈，不提供源代码。
@@ -63,13 +63,13 @@ homestream 是一个跨端媒体中心与播放器，支持 **Android / Android 
 
 **备用 / 私密渠道（邮箱）**：`Yezhihua_yzh@163.com`
 
-- 邮件主题请使用：`[homestream反馈] <平台> <版本> - <摘要>`，例如 `[homestream反馈] Android/TV 624441 - 多屏音量条遮挡信息`
+- 邮件主题请使用：`[homestream反馈] <平台> <版本> - <摘要>`，例如 `[homestream反馈] Android Phone/Pad/TV 624441 - 多屏音量条遮挡信息`
 - 敏感问题（涉及隐私、安全或不便公开的内容）请直接发邮件，不要发到公开 Issue
 - 公开 Issue 与邮件里都不要包含 Cookie、账号、Token、完整播放链接、局域网 IP、私人路径等敏感信息
 
 提交时如果方便，请附上：
 
-- 平台：`Android/TV` 或 `Windows`
+- 平台：`Android Phone/Pad/TV` 或 `Windows`
 - 应用版本：例如 `624441` / `0.1.0-mobile+b524441.573`，或 Windows `0.3.31`
 - 设备 / 系统版本
 - 问题现象与复现步骤
