@@ -1,12 +1,12 @@
 # homestream
 
-> 跨端媒体中心与播放器，支持 Android、Android TV 与 Windows。
+> 跨端媒体中心与播放器，支持 Android Phone/Pad/TV 与 Windows。
 
 homestream 提供点播、直播、球赛多屏同看、电台/音乐、TXT/EPUB 阅读与局域网跨端同步。主要内容与观看进度保存在本机，不需要注册账号。
 
 ## 平台
 
-- Android 7.0+（手机、平板与 Android TV 共用同一个 APK）
+- Android 7.0+（Phone/Pad/TV 共用同一个 APK）
 - Windows 10 / 11 x64（安装版与便携版）
 - 不提供 macOS / Linux / iOS 版本
 
