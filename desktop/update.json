@@ -1,0 +1,15 @@
+{
+  "version": "0.3.31",
+  "notes": "新增应用内意见反馈：「我的 - 关于与更新 - 问题与建议」支持邮件（Yezhihua_yzh@163.com）或 GitHub Issue 提交，可预览/取消脱敏诊断信息，不自动上传；多屏同看：当前比赛底部控制条改为操作时显示、停止操作后自动隐藏（暂停或异常时保持显示），减少对比赛画面的遮挡；更新通道切换到 GitHub 公开仓库 yezhihua419-beep/homestream，后续版本从新仓库检查更新",
+  "publishedAt": "2026-12-31T04:54:51Z",
+  "installer": {
+    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/homestream/releases/download/desktop-v0.3.31/homestream-desktop-setup-0.3.31-x64.exe",
+    "size": 189216664,
+    "sha256": "acdeb4c0605d61e8ac9e7054e4eb90b004bb0ef3e82ec42bece11cbb37329165"
+  },
+  "portable": {
+    "url": "https://gh-proxy.com/https://github.com/yezhihua419-beep/homestream/releases/download/desktop-v0.3.31/homestream-desktop-portable-0.3.31-x64.exe",
+    "size": 188989005,
+    "sha256": "a247c98deb5ceee78a8e17da1d3936cdf36cb70c84b0ad6e03c10e25d2cd41cc"
+  }
+}
