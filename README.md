@@ -70,7 +70,7 @@ homestream 是一个跨端媒体中心与播放器，支持 **Android Phone/Pad/
 提交时如果方便，请附上：
 
 - 平台：`Android Phone/Pad/TV` 或 `Windows`
-- 应用版本：例如 `624441` / `0.1.0-mobile+b524441.573`，或 Windows `0.3.31`
+- 应用版本：例如 `624441` / `0.1.0-mobile+b524441.573`，或 Windows `0.3.32`
 - 设备 / 系统版本
 - 问题现象与复现步骤
 - 期望结果（如有）
