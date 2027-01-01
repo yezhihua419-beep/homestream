@@ -63,14 +63,14 @@ homestream 是一个跨端媒体中心与播放器，支持 **Android Phone/Pad/
 
 **备用 / 私密渠道（邮箱）**：`Yezhihua_yzh@163.com`
 
-- 邮件主题请使用：`[homestream反馈] <平台> <版本> - <摘要>`，例如 `[homestream反馈] Android Phone/Pad/TV 624441 - 多屏音量条遮挡信息`
+- 邮件主题请使用：`[homestream反馈] <平台> <版本> - <摘要>`，例如 `[homestream反馈] Android Phone/Pad/TV 625738 - 多屏音量条遮挡信息`
 - 敏感问题（涉及隐私、安全或不便公开的内容）请直接发邮件，不要发到公开 Issue
 - 公开 Issue 与邮件里都不要包含 Cookie、账号、Token、完整播放链接、局域网 IP、私人路径等敏感信息
 
 提交时如果方便，请附上：
 
 - 平台：`Android Phone/Pad/TV` 或 `Windows`
-- 应用版本：例如 `624441` / `0.1.0-mobile+b524441.573`，或 Windows `0.3.32`
+- 应用版本：例如 `625738` / `0.1.0-mobile+b525738.574`，或 Windows `0.3.32`
 - 设备 / 系统版本
 - 问题现象与复现步骤
 - 期望结果（如有）
